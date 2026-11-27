@@ -1,0 +1,17 @@
+{
+    "name": "CoachWay Driver Intelligence",
+    "short_name": "CoachWay",
+    "description": "Smart Hub for Coach Drivers",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#1e293b",
+    "icons": [
+        {
+            "src": "icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
